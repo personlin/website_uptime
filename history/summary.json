@@ -11,8 +11,8 @@
     "uptimeMonth": "99.91%",
     "uptimeYear": "99.96%",
     "time": 161,
-    "timeDay": 52,
-    "timeWeek": 107,
+    "timeDay": 57,
+    "timeWeek": 103,
     "timeMonth": 194,
     "timeYear": 138,
     "dailyMinutesDown": {
@@ -32,17 +32,17 @@
     "slug": "sinotech",
     "status": "up",
     "uptime": "99.85%",
-    "uptimeDay": "99.82%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.09%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "99.08%",
     "time": 3736,
-    "timeDay": 2734,
-    "timeWeek": 2266,
-    "timeMonth": 2519,
-    "timeYear": 4014,
+    "timeDay": 2650,
+    "timeWeek": 2301,
+    "timeMonth": 2474,
+    "timeYear": 4009,
     "dailyMinutesDown": {
-      "2026-06-14": 283,
+      "2026-06-14": 329,
       "2026-06-15": 356,
       "2026-06-16": 380,
       "2026-06-17": 52,
@@ -92,8 +92,7 @@
       "2026-08-19": 17,
       "2026-08-20": 18,
       "2026-09-09": 21,
-      "2026-10-19": 25,
-      "2026-12-13": 3
+      "2026-10-19": 25
     }
   },
   {
@@ -107,9 +106,9 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.67%",
-    "time": 1293,
-    "timeDay": 1054,
-    "timeWeek": 995,
+    "time": 1294,
+    "timeDay": 1055,
+    "timeWeek": 992,
     "timeMonth": 990,
     "timeYear": 1334,
     "dailyMinutesDown": {
@@ -151,10 +150,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 360,
-    "timeDay": 241,
-    "timeWeek": 290,
-    "timeMonth": 247,
+    "time": 359,
+    "timeDay": 47,
+    "timeWeek": 248,
+    "timeMonth": 238,
     "timeYear": 380,
     "dailyMinutesDown": {
       "2026-03-11": 20,
@@ -176,9 +175,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 301,
-    "timeDay": 230,
-    "timeWeek": 268,
-    "timeMonth": 289,
+    "timeDay": 259,
+    "timeWeek": 260,
+    "timeMonth": 288,
     "timeYear": 286,
     "dailyMinutesDown": {
       "2026-04-09": 38
@@ -196,10 +195,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 455,
-    "timeDay": 111,
-    "timeWeek": 377,
-    "timeMonth": 340,
-    "timeYear": 473,
+    "timeDay": 297,
+    "timeWeek": 366,
+    "timeMonth": 344,
+    "timeYear": 474,
     "dailyMinutesDown": {
       "2026-09-21": 18
     }
