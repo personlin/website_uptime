@@ -11,8 +11,8 @@
     "uptimeMonth": "99.91%",
     "uptimeYear": "99.96%",
     "time": 161,
-    "timeDay": 0,
-    "timeWeek": 67,
+    "timeDay": 141,
+    "timeWeek": 77,
     "timeMonth": 173,
     "timeYear": 137,
     "dailyMinutesDown": {
@@ -29,16 +29,16 @@
     "url": "https://www.sinotech.org.tw",
     "icon": "https://icons.duckduckgo.com/ip3/www.sinotech.org.tw.ico",
     "slug": "sinotech",
-    "status": "down",
+    "status": "up",
     "uptime": "99.85%",
-    "uptimeDay": "98.80%",
-    "uptimeWeek": "99.43%",
-    "uptimeMonth": "99.87%",
+    "uptimeDay": "98.64%",
+    "uptimeWeek": "99.41%",
+    "uptimeMonth": "99.86%",
     "uptimeYear": "99.12%",
-    "time": 3652,
-    "timeDay": 2101,
-    "timeWeek": 2358,
-    "timeMonth": 2405,
+    "time": 3654,
+    "timeDay": 2247,
+    "timeWeek": 2382,
+    "timeMonth": 2418,
     "timeYear": 3900,
     "dailyMinutesDown": {
       "2026-06-14": 56,
@@ -93,7 +93,7 @@
       "2026-09-09": 21,
       "2026-10-19": 25,
       "2026-12-18": 39,
-      "2026-12-19": 17
+      "2026-12-19": 19
     }
   },
   {
@@ -107,9 +107,9 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.67%",
-    "time": 1264,
-    "timeDay": 1038,
-    "timeWeek": 1039,
+    "time": 1263,
+    "timeDay": 1029,
+    "timeWeek": 1038,
     "timeMonth": 1005,
     "timeYear": 1325,
     "dailyMinutesDown": {
@@ -152,9 +152,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 352,
-    "timeDay": 0,
-    "timeWeek": 175,
-    "timeMonth": 240,
+    "timeDay": 383,
+    "timeWeek": 204,
+    "timeMonth": 245,
     "timeYear": 378,
     "dailyMinutesDown": {
       "2026-03-11": 20,
@@ -176,8 +176,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 301,
-    "timeDay": 0,
-    "timeWeek": 299,
+    "timeDay": 271,
+    "timeWeek": 295,
     "timeMonth": 280,
     "timeYear": 287,
     "dailyMinutesDown": {
@@ -196,10 +196,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 454,
-    "timeDay": 0,
-    "timeWeek": 372,
-    "timeMonth": 334,
-    "timeYear": 475,
+    "timeDay": 290,
+    "timeWeek": 360,
+    "timeMonth": 332,
+    "timeYear": 474,
     "dailyMinutesDown": {
       "2026-09-21": 18
     }
