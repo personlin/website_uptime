@@ -11,9 +11,9 @@
     "uptimeMonth": "99.91%",
     "uptimeYear": "99.96%",
     "time": 161,
-    "timeDay": 61,
-    "timeWeek": 64,
-    "timeMonth": 172,
+    "timeDay": 0,
+    "timeWeek": 67,
+    "timeMonth": 173,
     "timeYear": 137,
     "dailyMinutesDown": {
       "2026-07-10": 61,
@@ -29,17 +29,17 @@
     "url": "https://www.sinotech.org.tw",
     "icon": "https://icons.duckduckgo.com/ip3/www.sinotech.org.tw.ico",
     "slug": "sinotech",
-    "status": "up",
+    "status": "down",
     "uptime": "99.85%",
-    "uptimeDay": "98.50%",
-    "uptimeWeek": "99.39%",
-    "uptimeMonth": "99.86%",
+    "uptimeDay": "98.80%",
+    "uptimeWeek": "99.43%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "99.12%",
-    "time": 3650,
-    "timeDay": 2162,
-    "timeWeek": 2350,
-    "timeMonth": 2390,
-    "timeYear": 3903,
+    "time": 3652,
+    "timeDay": 2101,
+    "timeWeek": 2358,
+    "timeMonth": 2405,
+    "timeYear": 3900,
     "dailyMinutesDown": {
       "2026-06-14": 56,
       "2026-06-15": 356,
@@ -93,7 +93,7 @@
       "2026-09-09": 21,
       "2026-10-19": 25,
       "2026-12-18": 39,
-      "2026-12-19": 21
+      "2026-12-19": 17
     }
   },
   {
@@ -108,9 +108,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.67%",
     "time": 1264,
-    "timeDay": 1076,
+    "timeDay": 1038,
     "timeWeek": 1039,
-    "timeMonth": 1001,
+    "timeMonth": 1005,
     "timeYear": 1325,
     "dailyMinutesDown": {
       "2026-01-21": 23,
@@ -152,9 +152,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 352,
-    "timeDay": 250,
-    "timeWeek": 184,
-    "timeMonth": 239,
+    "timeDay": 0,
+    "timeWeek": 175,
+    "timeMonth": 240,
     "timeYear": 378,
     "dailyMinutesDown": {
       "2026-03-11": 20,
@@ -176,9 +176,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 301,
-    "timeDay": 348,
-    "timeWeek": 289,
-    "timeMonth": 279,
+    "timeDay": 0,
+    "timeWeek": 299,
+    "timeMonth": 280,
     "timeYear": 287,
     "dailyMinutesDown": {
       "2026-04-09": 38
@@ -196,10 +196,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 454,
-    "timeDay": 270,
-    "timeWeek": 335,
-    "timeMonth": 338,
-    "timeYear": 474,
+    "timeDay": 0,
+    "timeWeek": 372,
+    "timeMonth": 334,
+    "timeYear": 475,
     "dailyMinutesDown": {
       "2026-09-21": 18
     }
