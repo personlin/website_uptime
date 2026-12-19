@@ -29,19 +29,19 @@
     "url": "https://www.sinotech.org.tw",
     "icon": "https://icons.duckduckgo.com/ip3/www.sinotech.org.tw.ico",
     "slug": "sinotech",
-    "status": "up",
+    "status": "down",
     "uptime": "99.85%",
-    "uptimeDay": "98.93%",
-    "uptimeWeek": "99.61%",
+    "uptimeDay": "98.92%",
+    "uptimeWeek": "99.60%",
     "uptimeMonth": "99.91%",
-    "uptimeYear": "99.11%",
-    "time": 3792,
+    "uptimeYear": "99.12%",
+    "time": 3794,
     "timeDay": 2355,
     "timeWeek": 2430,
     "timeMonth": 2430,
     "timeYear": 3923,
     "dailyMinutesDown": {
-      "2026-06-14": 152,
+      "2026-06-14": 84,
       "2026-06-15": 356,
       "2026-06-16": 380,
       "2026-06-17": 52,
@@ -92,7 +92,8 @@
       "2026-08-20": 18,
       "2026-09-09": 21,
       "2026-10-19": 25,
-      "2026-12-18": 39
+      "2026-12-18": 39,
+      "2026-12-19": 0
     }
   },
   {
@@ -102,9 +103,9 @@
     "slug": "procal-tech",
     "status": "up",
     "uptime": "86.49%",
-    "uptimeDay": "99.32%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.67%",
     "time": 1264,
     "timeDay": 1074,
@@ -136,8 +137,7 @@
       "2026-10-12": 37,
       "2026-10-16": 17,
       "2026-10-20": 42,
-      "2026-11-01": 15,
-      "2026-12-19": 10
+      "2026-11-01": 15
     }
   },
   {
