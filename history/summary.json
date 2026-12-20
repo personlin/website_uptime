@@ -29,17 +29,17 @@
     "url": "https://www.sinotech.org.tw",
     "icon": "https://icons.duckduckgo.com/ip3/www.sinotech.org.tw.ico",
     "slug": "sinotech",
-    "status": "down",
+    "status": "up",
     "uptime": "99.85%",
-    "uptimeDay": "98.66%",
-    "uptimeWeek": "99.24%",
-    "uptimeMonth": "99.83%",
-    "uptimeYear": "99.13%",
-    "time": 3674,
-    "timeDay": 2517,
-    "timeWeek": 2349,
-    "timeMonth": 2413,
-    "timeYear": 3878,
+    "uptimeDay": "97.98%",
+    "uptimeWeek": "99.15%",
+    "uptimeMonth": "99.80%",
+    "uptimeYear": "99.12%",
+    "time": 3675,
+    "timeDay": 2570,
+    "timeWeek": 2365,
+    "timeMonth": 2422,
+    "timeYear": 3877,
     "dailyMinutesDown": {
       "2026-06-14": 22,
       "2026-06-15": 356,
@@ -94,7 +94,7 @@
       "2026-10-19": 25,
       "2026-12-18": 39,
       "2026-12-19": 17,
-      "2026-12-20": 19
+      "2026-12-20": 29
     }
   },
   {
