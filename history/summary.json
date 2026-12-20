@@ -190,20 +190,20 @@
     "url": "https://yibentsai.info/",
     "icon": "https://icons.duckduckgo.com/ip3/yibentsai.info.ico",
     "slug": "prof-yi-ben-tsai",
-    "status": "down",
+    "status": "up",
     "uptime": "99.98%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.53%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
-    "time": 460,
-    "timeDay": 1720,
-    "timeWeek": 709,
-    "timeMonth": 426,
-    "timeYear": 482,
+    "time": 459,
+    "timeDay": 1260,
+    "timeWeek": 668,
+    "timeMonth": 424,
+    "timeYear": 481,
     "dailyMinutesDown": {
       "2026-09-21": 18,
-      "2026-12-20": 0
+      "2026-12-20": 7
     }
   }
 ]
