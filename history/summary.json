@@ -31,17 +31,17 @@
     "slug": "sinotech",
     "status": "up",
     "uptime": "99.85%",
-    "uptimeDay": "97.31%",
-    "uptimeWeek": "99.22%",
-    "uptimeMonth": "99.82%",
-    "uptimeYear": "99.13%",
+    "uptimeDay": "97.47%",
+    "uptimeWeek": "99.24%",
+    "uptimeMonth": "99.83%",
+    "uptimeYear": "99.12%",
     "time": 3656,
     "timeDay": 2142,
     "timeWeek": 2354,
     "timeMonth": 2400,
     "timeYear": 3890,
     "dailyMinutesDown": {
-      "2026-06-14": 22,
+      "2026-06-14": 56,
       "2026-06-15": 356,
       "2026-06-16": 380,
       "2026-06-17": 52,
@@ -94,7 +94,7 @@
       "2026-10-19": 25,
       "2026-12-18": 39,
       "2026-12-19": 17,
-      "2026-12-20": 21
+      "2026-12-20": 19
     }
   },
   {
@@ -110,8 +110,8 @@
     "uptimeYear": "99.67%",
     "time": 1263,
     "timeDay": 1020,
-    "timeWeek": 1038,
-    "timeMonth": 1005,
+    "timeWeek": 1039,
+    "timeMonth": 1004,
     "timeYear": 1325,
     "dailyMinutesDown": {
       "2026-01-21": 23,
@@ -190,19 +190,20 @@
     "url": "https://yibentsai.info/",
     "icon": "https://icons.duckduckgo.com/ip3/yibentsai.info.ico",
     "slug": "prof-yi-ben-tsai",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 454,
-    "timeDay": 290,
-    "timeWeek": 360,
-    "timeMonth": 332,
-    "timeYear": 474,
+    "time": 460,
+    "timeDay": 1720,
+    "timeWeek": 709,
+    "timeMonth": 426,
+    "timeYear": 482,
     "dailyMinutesDown": {
-      "2026-09-21": 18
+      "2026-09-21": 18,
+      "2026-12-20": 0
     }
   }
 ]
