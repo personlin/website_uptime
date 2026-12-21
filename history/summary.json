@@ -29,19 +29,19 @@
     "url": "https://www.sinotech.org.tw",
     "icon": "https://icons.duckduckgo.com/ip3/www.sinotech.org.tw.ico",
     "slug": "sinotech",
-    "status": "up",
+    "status": "down",
     "uptime": "99.85%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "99.24%",
     "uptimeMonth": "99.83%",
-    "uptimeYear": "99.12%",
-    "time": 3680,
+    "uptimeYear": "99.13%",
+    "time": 3681,
     "timeDay": 2820,
     "timeWeek": 2430,
     "timeMonth": 2466,
     "timeYear": 3877,
     "dailyMinutesDown": {
-      "2026-06-14": 56,
+      "2026-06-14": 22,
       "2026-06-15": 356,
       "2026-06-16": 380,
       "2026-06-17": 52,
@@ -94,7 +94,8 @@
       "2026-10-19": 25,
       "2026-12-18": 39,
       "2026-12-19": 17,
-      "2026-12-20": 19
+      "2026-12-20": 19,
+      "2026-12-21": 0
     }
   },
   {
@@ -102,17 +103,17 @@
     "url": "https://iot.procal-tech.com/iotportal/Login.aspx?ReturnUrl=%2fiotportal%2f",
     "icon": "https://icons.duckduckgo.com/ip3/iot.procal-tech.com.ico",
     "slug": "procal-tech",
-    "status": "down",
+    "status": "up",
     "uptime": "86.50%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.38%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.67%",
     "time": 1263,
-    "timeDay": 904,
-    "timeWeek": 1022,
-    "timeMonth": 1002,
-    "timeYear": 1323,
+    "timeDay": 889,
+    "timeWeek": 1014,
+    "timeMonth": 999,
+    "timeYear": 1322,
     "dailyMinutesDown": {
       "2026-01-21": 23,
       "2026-07-15": 34,
@@ -139,7 +140,7 @@
       "2026-10-16": 17,
       "2026-10-20": 42,
       "2026-11-01": 15,
-      "2026-12-21": 0
+      "2026-12-21": 9
     }
   },
   {
