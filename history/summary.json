@@ -36,8 +36,8 @@
     "uptimeMonth": "99.65%",
     "uptimeYear": "99.16%",
     "time": 3622,
-    "timeDay": 1992,
-    "timeWeek": 2324,
+    "timeDay": 1555,
+    "timeWeek": 2222,
     "timeMonth": 2375,
     "timeYear": 3791,
     "dailyMinutesDown": {
@@ -104,15 +104,15 @@
     "url": "https://iot.procal-tech.com/iotportal/Login.aspx?ReturnUrl=%2fiotportal%2f",
     "icon": "https://icons.duckduckgo.com/ip3/iot.procal-tech.com.ico",
     "slug": "procal-tech",
-    "status": "up",
-    "uptime": "86.55%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "86.56%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.67%",
-    "time": 1264,
-    "timeDay": 896,
-    "timeWeek": 949,
+    "time": 1265,
+    "timeDay": 802,
+    "timeWeek": 954,
     "timeMonth": 989,
     "timeYear": 1314,
     "dailyMinutesDown": {
@@ -140,7 +140,8 @@
       "2026-10-12": 37,
       "2026-10-16": 17,
       "2026-10-20": 42,
-      "2026-11-01": 15
+      "2026-11-01": 15,
+      "2026-12-29": 0
     }
   },
   {
